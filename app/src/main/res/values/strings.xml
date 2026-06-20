@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Bank Voice Assistant</string>
+    <string name="screen_title">Bank Voice Assistant</string>
+    <string name="welcome_message">Welcome!\n\nAsk about account opening, loans, cards, interest rates, branch services, or digital banking.</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Checking banking information…</string>
+    <string name="status_error">Error</string>
+    <string name="status_permission_required">Microphone permission required</string>
+    <string name="speak">Speak</string>
+    <string name="speak_now">Speak now</string>
+    <string name="speech_not_available">Speech recognition is not available on this device.</string>
+    <string name="permission_denied">Microphone permission is required to ask a voice question.</string>
+    <string name="out_of_scope">I can only answer supported banking-service questions, such as accounts, loans, cards, interest rates, branches, and digital banking.</string>
+    <string name="backend_error">I could not reach the banking assistant. Please try again.</string>
+    <string name="conversation_format">You:\n\n%1$s\n\nAssistant:\n\n%2$s</string>
+</resources>
